@@ -77,7 +77,7 @@ Quem procura pelo nome de hoje perde o registro antigo. Datas das fichas do IBGE
 
 ## Agreste: livros de cartório no FamilySearch
 
-Lidos ou folheados por [Lucasilva999](https://github.com/Lucasilva999) de 23 a 27/12/2026, com conta grátis, de casa. O número é o do grupo de imagens, para pôr em `q.groupName` ou `q.filmNumber`. As primeiras e as últimas imagens costumam ter cadeado, e o miolo abre.
+Lidos ou folheados por [Lucasilva999](https://github.com/Lucasilva999) de 23 a 27/12/2026, com conta grátis, de casa. O número é o do grupo de imagens, para pôr em `q.groupName` ou `q.filmNumber` ([como buscar num filme só](../metodos/03-familysearch-buscar.md)). As primeiras e as últimas imagens costumam ter cadeado, e o miolo abre.
 
 | Lugar | O que há e onde | Repare |
 |---|---|---|
