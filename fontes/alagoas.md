@@ -64,7 +64,7 @@ Só fiz buscas na transcrição e abri folhas soltas: não li nenhum desses livr
 Fica em Maceió, na rua Sá e Albuquerque, em Jaraguá. Regras das [normas do Arquivo e dos formulários](https://www.arquivopublico.al.gov.br/servicos/atendimento), lidas em 28/12/2026. **Ainda não fiz um pedido:** não sei quanto demora na prática.
 
 1. Ache a caixa no [catálogo](https://www.arquivopublico.al.gov.br/documentos?task=download.send&id=128&catid=9&m=0): procure no PDF o nome da cidade, também o antigo, e anote o número e os anos.
-2. Faça o cadastro de pesquisador, uma vez só. Há formulário na página de atendimento. Pede documento de identidade.
+2. Faça o cadastro de pesquisador, uma vez só. Há formulário na página de atendimento. Pede CPF e documento com foto.
 3. Marque a visita com pelo menos três dias úteis de antecedência, na sede, por telefone ou por e-mail. O horário é de segunda a sexta, das 8h às 14h, para maiores de 18 anos.
 4. Diga o assunto certo: só mostram o que foi pedido. Outro assunto exige novo agendamento.
 5. Leve lápis e papel. Foto, só com autorização e sem flash. Pode ser preciso levar luvas e máscara.
